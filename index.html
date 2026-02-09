@@ -30,20 +30,38 @@
             border-radius: 8px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.1);
         }
+
+        /* ARTICLE BLOCK */
         .article {
+            display: flex;
+            gap: 20px;
             padding: 20px 0;
             border-bottom: 1px solid #ddd;
+            align-items: flex-start;
         }
         .article:last-child {
             border-bottom: none;
         }
-        .article a {
+
+        /* IMAGE */
+        .article img {
+            width: 180px;
+            height: auto;
+            border-radius: 6px;
+            object-fit: cover;
+        }
+
+        /* TEXT */
+        .article-content {
+            flex: 1;
+        }
+        .article-content a {
             text-decoration: none;
             color: #0077cc;
             font-size: 22px;
             font-weight: bold;
         }
-        .article a:hover {
+        .article-content a:hover {
             text-decoration: underline;
         }
         .desc {
@@ -51,6 +69,16 @@
             font-size: 16px;
             color: #555;
             line-height: 1.5;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 700px) {
+            .article {
+                flex-direction: column;
+            }
+            .article img {
+                width: 100%;
+            }
         }
     </style>
 </head>
@@ -62,26 +90,23 @@
 
 <div class="container">
 
+    <!-- ARTICLE 1 -->
     <div class="article">
-        <a href="https://www.social-media-downloader-bot.com/2026/02/introducing-smdb-mobile-social-media.html" target="_blank">
-            Introducing SMDB Mobile – A Free Social Media Downloader Bot for Android
-        </a>
-        <p class="desc">
-            Discover the brand‑new Android app designed to make downloading content from major social media platforms fast, simple, and completely free.  
-            This article explains how SMDB Mobile works, what platforms it supports, and why it offers a safer and more efficient alternative to traditional online downloaders.  
-            You’ll also learn about its lightweight design, privacy‑focused approach, and upcoming features planned for future releases.
-        </p>
-    </div>
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiC502VJvbByH8D48opR7v_oLFZ8zzEDbz6W4goTWzEEw7cke95-vIQApNjAODx2WSZ9CNi2M9U4lwIsClF4a-7tph1wMzIDQvp6d8i_Ph5RSexQ7jdY5AY8C6T__5MEdpjhmfXPq19lY4k1-EjvFchJetX7e4mD5zcBt0I9Uga1bMuvaTTIUcKbLNF30Qj/s1536/Copilot_20260207_183520.png" alt="SMDB Mobile Preview">
 
-    <!-- Add more articles by copying the block below:
-    <div class="article">
-        <a href="ARTICLE-URL" target="_blank">Article Title</a>
-        <p class="desc">A more detailed description of the article.</p>
+        <div class="article-content">
+            <a href="https://www.social-media-downloader-bot.com/2026/02/introducing-smdb-mobile-social-media.html" target="_blank">
+                Introducing SMDB Mobile – A Free Social Media Downloader Bot for Android
+            </a>
+            <p class="desc">
+                A detailed introduction to SMDB Mobile, the new Android app designed to simplify downloading content from major social media platforms.  
+                The article explains how the app works, its supported platforms, and why it offers a faster and safer alternative to traditional online downloaders.  
+                It also highlights the lightweight design, privacy‑focused architecture, and upcoming features planned for future updates.
+            </p>
+        </div>
     </div>
-    -->
 
 </div>
 
 </body>
 </html>
-
